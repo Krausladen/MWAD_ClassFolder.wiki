@@ -1,0 +1,1 @@
+Since module two's assignment was based on refining the work done in module 1, I took the module 2 page that I created in module 1 and added everything I needed for the assignment by describing past work experience in the freight industry.  The refinement process did not add any pages, and left module 1 untouched.

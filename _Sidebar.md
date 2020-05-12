@@ -3,6 +3,5 @@ Directory listing:
 *Module 1  
 *Module 2  
 *Module 3  
-*SalesApp  
 *Module 4  
 *Infinite Science  

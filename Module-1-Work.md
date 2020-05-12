@@ -1,0 +1,1 @@
+Module one was really the creation of a course site spanning all modules of the course, setting up the rest of the class.  The module 1 page is limited in function, as development for the module 1 page ceased after module 2 started.

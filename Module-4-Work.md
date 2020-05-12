@@ -1,0 +1,1 @@
+Module 4 was supposed to be a refinement on the work done in module three, but I decided to start a site from scratch.  The result was the creation of "Infinite Science" news feed template.
